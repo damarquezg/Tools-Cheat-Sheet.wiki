@@ -1,6 +1,3 @@
------
-### GDB
-
 ### Starting
   * $> `gdb <exec-file>`
   * $> `gdb --args <prog-file> <prog-args...>` : start gdb with program arguments
