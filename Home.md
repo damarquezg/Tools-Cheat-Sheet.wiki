@@ -1,7 +1,7 @@
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-[Lists](#lists)  
+[GDB](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GDB)  
+[Valgrind](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/Valgrind)  
+[GIT](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GIT)  
 [Links](#links)  
 [Images](#images)  
 [Code and Syntax Highlighting](#code)  
