@@ -28,7 +28,7 @@
   * $> `git rebase master` : rebase the branch on top of master, in order to merge master commits that were done after the branch was started (if you have to resolve conflicts, do `git add .` and `git rebase --continue` once you resolved conflicts for a commit)
 
 ### Collaborative repository management
-  * $> Cf RepositoryGuide to create a shared git repository
+  * [Repository-Guide](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/Repository-Guide) to create a shared git repository
   * $> `git clone <repo-addr>` : copy the distant repository (<repo-addr> can be "http://<repo>" or "ssh://<user>@<repo>")
   * $> `git pull [<repo-addr>]` : update from the distant repository (fetch and merge)
   * $> `git pull --rebase [<repo-addr>]` : instead of merging your pending commits with the new ones on master, rebase your pending commits on the top of master ; it creates a cleaner tree and avoids artificial "merged" commits.
@@ -55,7 +55,7 @@
 
 ### Creating a remote repository
 
-Cf RepositoryGuide
+[Repository-Guide](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/Repository-Guide)
 
 ### Editing and collapsing commits
 
