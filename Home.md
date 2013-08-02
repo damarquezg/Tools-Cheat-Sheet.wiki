@@ -1,13 +1,5 @@
-##### Table of Contents  
+#### Table of Contents  
+
 [GDB](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GDB)  
 [Valgrind](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/Valgrind)  
 [GIT](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GIT)  
-[Links](#links)  
-[Images](#images)  
-[Code and Syntax Highlighting](#code)  
-[Tables](#tables)  
-[Blockquotes](#blockquotes)  
-[Inline HTML](#html)  
-[Horizontal Rule](#hr)  
-[Line Breaks](#lines)  
-[Youtube videos](#videos)  
