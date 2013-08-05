@@ -10,6 +10,7 @@ Feel free to add new tools, new commands, and to make corrections.
 [GDB](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GDB)  
 [Valgrind](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/Valgrind)  
 [GIT](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GIT)  
+[How to create a shared GIT repository](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GIT)
 [GCC](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/GCC)   
 [FFmpeg](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/FFmpeg)  
 [Screen](https://github.com/damarquezg/Tools-Cheat-Sheet/wiki/Screen)  
