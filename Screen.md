@@ -1,5 +1,3 @@
-### Screen
-
 Command line options :
 
   * `-ls` : show running screens
