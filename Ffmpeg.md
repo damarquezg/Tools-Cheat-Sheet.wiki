@@ -12,12 +12,10 @@ Here a sample command line to compress with _theora_ (should work on all Linuxes
 
 Here a sample command line for _H264_ (requires _ffmpeg_ to be compiled with _libx264_ support):
 
-
     ffmpeg -f x11grab -s xga -r 25 -i :0.0 -vcodec libx264 -vpre lossless_fast -an -threads 0 /tmp/out.mp4
     ffmpeg -f x11grab -s 1920x1080 -r 25 -i :0.0 -vcodec libx264 -vpre lossless_fast -an -threads 0 /tmp/out.mp4
 
  * if Unrecognized option ‘preset’
-
 
     sudo apt-get install x264 libx264-120 libx264-dev libavcodec-extra-53
 
