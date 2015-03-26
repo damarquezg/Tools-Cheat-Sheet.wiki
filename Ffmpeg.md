@@ -17,7 +17,7 @@ Here a sample command line for _H264_ (requires _ffmpeg_ to be compiled with _li
 
  * if Unrecognized option ‘preset’
 
-    sudo apt-get install x264 libx264-120 libx264-dev libavcodec-extra-53
+    `sudo apt-get install x264 libx264-120 libx264-dev libavcodec-extra-53`
 
  * _libx264_ has several presets available. Get a list (and explanations) [here](http://juliensimon.blogspot.com/2009/01/howto-ffmpeg-x264-presets.html).
 
