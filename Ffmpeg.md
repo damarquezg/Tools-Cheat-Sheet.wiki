@@ -16,6 +16,10 @@ Here a sample command line for _H264_ (requires _ffmpeg_ to be compiled with _li
     ffmpeg -f x11grab -s xga -r 25 -i :0.0 -vcodec libx264 -vpre lossless_fast -an -threads 0 /tmp/out.mp4
     ffmpeg -f x11grab -s 1920x1080 -r 25 -i :0.0 -vcodec libx264 -vpre lossless_fast -an -threads 0 /tmp/out.mp4
 
+ * if error
+
+     sudo apt-get install x264 libx264-120 libx264-dev libavcodec-extra-53
+
  * _libx264_ has several presets available. Get a list (and explanations) [here](http://juliensimon.blogspot.com/2009/01/howto-ffmpeg-x264-presets.html).
 
 ### Live streaming
